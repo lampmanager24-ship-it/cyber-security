@@ -1,0 +1,7 @@
+[Bb]in/
+[Oo]bj/
+
+*.suo
+*.cache
+.DS_Store
+.vscode/
